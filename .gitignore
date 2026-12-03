@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# uv and virtual environments
+.venv/
+uv.lock
+
+# data and outputs: nothing but the placeholder is committed
+data/*
+!data/.gitkeep
+results/
+
+# secrets and local settings
+.env
+.DS_Store

@@ -1,0 +1,22 @@
+[project]
+name = "avow"
+version = "0.1.0"
+description = "Anytime-valid, world-model-assisted auditing of remote sensing agents' numerical answers"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24"]
+
+[dependency-groups]
+dev = ["pytest>=7"]
+
+[build-system]
+requires = ["hatchling>=1.26"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["avow"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

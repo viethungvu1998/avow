@@ -9,21 +9,6 @@ replacement, runs the reference on them and keeps one anytime-valid betting conf
 total. Every submission on the same template is judged on that sequence, so resubmissions add no risk. A world model
 learned from earlier audits supplies a control and a sampling law that cut reads; validity holds whatever it predicts.
 
-## Scope
-
-This release holds the method's statistical core and its interfaces:
-
-- binding (graph check, template rules, answer flags and the zero-read verdict);
-- the committed draw with a beacon, the uniform or defensive law, and known or lazily paired controls;
-- the shared confidence sequence with its verdicts, value stop, read-on value and witness tile;
-- the nested world model with its planning heuristic.
-
-The caller supplies the program-to-stage-vector compiler, the unit reader that runs the reference program on a
-tile, and the beacon values. The release does not include Earth Engine execution, an LLM proposer (`RuleParser` is
-a deterministic stand-in), ratio and histogram-bracket templates, the stage-hybrid step of the witness, the
-world model's gap head, or persistent registries. `Beacon("...")` with a fixed string gives reproducible draws for
-simulation; in deployment each batch takes a value published after its commitment.
-
 ## Install
 
 ```bash
